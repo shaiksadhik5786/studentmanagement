@@ -75,7 +75,7 @@ public class StudentController {
         model.addAttribute("courses", courseDetails);
 
         Course[] allCourses = temp.getForObject(
-                "hhttps://student-management-api-production-0d21.up.railway.app/students/courses/",
+                "https://student-management-api-production-0d21.up.railway.app/students/courses/",
                 Course[].class
         );
         model.addAttribute("allCourses", allCourses);
